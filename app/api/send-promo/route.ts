@@ -57,21 +57,21 @@ export async function POST(request: Request) {
     await transporter.sendMail({
       from: { name: "Cinema La Plata", address: gmailUser },
       to: email,
-      subject: "¡Que los cumplas feliz! Tenés 30% OFF en el Candy Bar",
+      subject: "¡Que los cumplas feliz Laura! Tenés 30% OFF en el Candy Bar",
       html: buildPromoEmail(siteUrl),
     });
 
     await transporter.sendMail({
       from: { name: "Cinema La Plata", address: gmailUser },
       to: email,
-      subject: "Cartelera de Cinema La Plata",
+      subject: "Descubrí tu próxima historia Laura!",
       html: buildCarteleraEmail(siteUrl, movies),
     });
 
     await transporter.sendMail({
       from: { name: "Cinema La Plata", address: gmailUser },
       to: email,
-      subject: "Cinema La Plata",
+      subject: "Laura aprovechá tu 2x1 con amigos!",
       html: buildFriendsEmail(siteUrl),
     });
 
